@@ -7,7 +7,7 @@
 ### Optional:
 - Duplex Terminator -> +1 Arrow for Damage
 - Tiger or T-Rex Pet -> If your Ferocity does not reach 500
-- 4/4 Hollow Armor (Fiery or above) & Hollow Wand -> +40 Ferocity, 1.1x Damage
+- 4/4 Hollow Armor (Fiery or above) & Hollow Wand -> +40 Ferocity, 1.2x Damage
 - Ragnarock -> Strength
 - Golden Dragon Pet -> Ragnarock Strength
 - Weirder Tuba -> +40 Strength, +10 Crit Damage
