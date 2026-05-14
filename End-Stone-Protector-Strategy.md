@@ -54,7 +54,7 @@ If you follow these steps correctly and have 150 Bonus Attack Speed ​​and su
 - David Cloak (Menacing Reforge) -> Magic Find
 - Implosion Belt (Menacing Reforge)
 - Manticore Claw (Menacing Reforge)
-- Chimera 5 Daedalus Blade (Divine Gift 3) -> Magic Find but useless
+- Chimera 5 Daedalus Blade (Divine Gift 3) -> Magic Find but useless, Ragnarock can be used as an alternative.
 
 Also you can check my latest video: https://www.youtube.com/watch?v=x5Fejr3-XBk
 
