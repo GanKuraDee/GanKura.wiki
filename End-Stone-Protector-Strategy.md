@@ -27,12 +27,20 @@
 5. After casting Ragnarock, switch to the Fatal Tempo Terminator and prefire arrows until the timer drops below 1 second.
 6. Switch to the Duplex Terminator and fire arrows at the golem.
 
-- If you follow these steps correctly and have 150 Bonus Attack Speed ​​and sufficient stats, you should be able to achieve kills in under 4 seconds (5 seconds while Derpy?) and a DPS of 7 to 8 million.
+- If you follow these steps correctly and have 150 Bonus Attack Speed ​​and sufficient stats (especially 500 Ferocity), you should be able to achieve kills in under 4 seconds (5 seconds while Derpy?) and a DPS of 7 to 8 million.
 
 # My current status and setup
 - Magical Power: 1,953
 - Power Stone: Fortuitous -> Crit Chance
-- Renowned Reforge, Legion 5, Ferocious Mana 10 on Thermodynamic Armor
-- Fatal Tempo 5 Terminator
-- Duplex 5 Terminator
+- Thermodynamic Armor (Renowned Reforge, Legion 5, Ferocious Mana 10)
+- Fatal Tempo 5 Terminator (Power 7, Snipe 4, Overload 5, Vicious 5)
+- Duplex 5 Terminator (Power 7, Snipe 4, Overload 5, Vicious 5)
 - Chimera 5 Ragnarock -> +1,024 Strength (with Hephaestus Remedies Lvl 200 Golden Dragon Pet)
+- Fiery 4/4 Hollow Armor
+- Weirder Tuba
+- SOS Flare
+- 32x Toxic Arrow Poison per Golem (64x while Derpy)
+- 4x Twilight Arrow Poison per Golem
+- Zombie Brain Mixin
+- Implosion Belt
+- Manticore Craw
