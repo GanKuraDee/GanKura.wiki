@@ -39,6 +39,7 @@ If you follow these steps correctly and have 150 Bonus Attack Speed ​​and su
 # My current status and setup
 - Magical Power: 1,953
 - Power Stone: Fortuitous -> Crit Chance
+- Accesory Enrichment: Magic Find
 - Thermodynamic Armor (Renowned Reforge, Legion 5, Ferocious Mana 10)
 - Fatal Tempo 5 Terminator (Spiritual Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
 - Duplex 5 Terminator (Spiritual Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
