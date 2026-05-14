@@ -53,3 +53,5 @@ If you follow these steps correctly and have 150 Bonus Attack Speed ​​and su
 - Manticore Claw
 
 Also you can check my latest video: https://www.youtube.com/watch?v=x5Fejr3-XBk
+
+# Appendix
