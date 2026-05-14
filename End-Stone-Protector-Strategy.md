@@ -55,3 +55,5 @@ If you follow these steps correctly and have 150 Bonus Attack Speed ​​and su
 Also you can check my latest video: https://www.youtube.com/watch?v=x5Fejr3-XBk
 
 # Appendix
+- My pb:
+<img width="829" height="457" alt="golemimage3" src="https://github.com/user-attachments/assets/1f993481-8f5b-4ecc-add4-5b7240c99d3a" />
