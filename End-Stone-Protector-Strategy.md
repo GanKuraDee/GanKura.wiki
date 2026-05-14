@@ -51,9 +51,15 @@ If you follow these steps correctly and have 150 Bonus Attack Speed ​​and su
 - 32x Toxic Arrow Poison per Golem (64x while Derpy)
 - 4x Twilight Arrow Poison per Golem
 - Zombie Brain Mixin
-- Rift Necklace (Menacing Reforge) -> Magic Find
-- David Cloak (Menacing Reforge) -> Magic Find
-- Chimera 5 Daedalus Blade (Divine Gift 3) -> Magic Find but useless, Ragnarock can be used as an alternative.
+- Implosion Belt (Menacing Reforge)
+- Manticore Claw (Menacing Reforge)
+
+#### For Magic Find:
+- 4/4 Sorrow Armor (Clover Helmet + 3/4 Sorrow Armor are just better)
+- Rift Necklace (Menacing Reforge)
+- David Cloak (Menacing Reforge)
+- Hephaestus Relic Lvl 200 Golden Dragon Pet
+- Chimera 5 Daedalus Blade (Divine Gift 3) -> Ragnarock can be used as an alternative
 
 Also you can check my latest video: https://www.youtube.com/watch?v=x5Fejr3-XBk
 
