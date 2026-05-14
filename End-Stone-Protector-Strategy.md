@@ -40,6 +40,7 @@ If you follow these steps correctly and have 150 Bonus Attack Speed ​​and su
 - Magical Power: 1,953
 - Power Stone: Fortuitous -> Crit Chance
 - Accesory Enrichment: Magic Find
+#### For DPS:
 - Thermodynamic Armor (Renowned Reforge, Legion 5, Ferocious Mana 10)
 - Fatal Tempo 5 Terminator (Spiritual Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
 - Duplex 5 Terminator (Spiritual Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
@@ -52,8 +53,6 @@ If you follow these steps correctly and have 150 Bonus Attack Speed ​​and su
 - Zombie Brain Mixin
 - Rift Necklace (Menacing Reforge) -> Magic Find
 - David Cloak (Menacing Reforge) -> Magic Find
-- Implosion Belt (Menacing Reforge)
-- Manticore Claw (Menacing Reforge)
 - Chimera 5 Daedalus Blade (Divine Gift 3) -> Magic Find but useless, Ragnarock can be used as an alternative.
 
 Also you can check my latest video: https://www.youtube.com/watch?v=x5Fejr3-XBk
