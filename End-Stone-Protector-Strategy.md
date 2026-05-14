@@ -49,8 +49,10 @@ If you follow these steps correctly and have 150 Bonus Attack Speed ​​and su
 - 32x Toxic Arrow Poison per Golem (64x while Derpy)
 - 4x Twilight Arrow Poison per Golem
 - Zombie Brain Mixin
-- Implosion Belt
-- Manticore Claw
+- Rift Necklace (Menacing Reforge) -> Magic Find
+- David Cloak (Menacing Reforge) -> Magic Find
+- Implosion Belt (Menacing Reforge)
+- Manticore Claw (Menacing Reforge)
 
 Also you can check my latest video: https://www.youtube.com/watch?v=x5Fejr3-XBk
 
