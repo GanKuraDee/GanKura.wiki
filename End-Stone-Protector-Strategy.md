@@ -34,7 +34,7 @@
 5. After casting Ragnarock, switch to the Fatal Tempo Terminator and prefire arrows until the timer drops below 1 second.
 6. Switch to the Duplex Terminator and fire arrows at the golem.
 
-- If you follow these steps correctly and have 150 Bonus Attack Speed ​​and sufficient stats (especially 500 Ferocity), you should be able to achieve kills in under 4 seconds (5 seconds while Derpy?) and a DPS of 7 to 8 million.
+If you follow these steps correctly and have 150 Bonus Attack Speed ​​and sufficient stats (especially 500 Ferocity), you should be able to achieve kills in under 4 seconds (5 seconds while Derpy?) and a DPS of 7 to 8 million.
 
 # My current status and setup
 - Magical Power: 1,953
@@ -51,3 +51,5 @@
 - Zombie Brain Mixin
 - Implosion Belt
 - Manticore Craw
+
+Also you can check my latest video: https://www.youtube.com/watch?v=x5Fejr3-XBk
