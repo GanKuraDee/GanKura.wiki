@@ -16,7 +16,7 @@
 - Twilight Arrow Poison (<=4 per Golem?) -> 1.1x Damage for 20s
 - Zombie Brain Mixin -> +10 Ferocity
 - Implosion Belt -> Increases explosion damage by 25%
-- Manticore Craw -> +4 Ferocity
+- Manticore Claw -> +4 Ferocity
 
 # Strategy
 0. Prepare Twilight (x4?) and Toxic Arrow Poison (x32?) in your inventory (Make sure to place them so that Twilight is consumed first).
@@ -50,6 +50,6 @@ If you follow these steps correctly and have 150 Bonus Attack Speed ​​and su
 - 4x Twilight Arrow Poison per Golem
 - Zombie Brain Mixin
 - Implosion Belt
-- Manticore Craw
+- Manticore Claw
 
 Also you can check my latest video: https://www.youtube.com/watch?v=x5Fejr3-XBk
