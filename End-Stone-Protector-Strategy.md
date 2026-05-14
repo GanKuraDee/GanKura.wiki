@@ -1,10 +1,38 @@
+# Setup
 ### Requirement:
-- 4/4 Thermodynamic Armor
-- Fatal Tempo Terminator (High tier recommended)
+- 4/4 Thermodynamic Armor -> +50 Bonus Attack Speed Cap
+- Fatal Tempo Terminator -> Ferocity
+- Explosive Arrows
 
 ### Optional:
-- 4/4 Hollow Armor (Fiery or above) & - Hollow Wand -> Ferocity, Damage
-- Chimera 5 Ragnarock -> Strength
-- Golden Dragon Pet (Pet item: Hephaestus Remedies) -> Ragnarock Strength
-- Weirder Tuba -> Strength
-- SOS Flare -> Ferocity, Strength, Crit Damage
+- Duplex Terminator -> +1 Arrow for Damage
+- Tiger or T-Rex Pet -> If your Ferocity does not reach 500
+- 4/4 Hollow Armor (Fiery or above) & Hollow Wand -> +40 Ferocity, 1.1x Damage
+- Ragnarock -> Strength
+- Golden Dragon Pet -> Ragnarock Strength
+- Weirder Tuba -> +40 Strength, +10 Crit Damage
+- SOS Flare -> +10 Ferocity, +5 Crit Damage
+- Toxic Arrow Poison (<=32 per Golem?) -> 10% additional Damage & Kills Golem Quickly
+- Twilight Arrow Poison (<=4 per Golem?) -> 1.1x Damage for 20s
+- Zombie Brain Mixin -> +10 Ferocity
+- Implosion Belt -> Increases explosion damage by 25%
+- Manticore Craw -> +4 Ferocity
+
+# Strategy
+0. Prepare Twilight (x4?) and Toxic Arrow Poison (x32?) in your inventory (Make sure to place them so that Twilight is consumed first).
+1. While waiting for the Golem to spawn, accumulate 30 Spirit Stacks by defeating mobs such as Zealots while wearing Hollow Armor.
+2. When the message "The ground begins to shake as an End Stone Protector rises from below!" appears in the chat, head to your prefire location and use Hollow Wand to activate Ichor Pool (while holding the Hollow Wand, left-click -> right-click).
+3. Use SOS Flare & Weirder Tuba.
+4. Use Ragnarock when the timer drops below 9 seconds.
+5. After casting Ragnarock, switch to the Fatal Tempo Terminator and prefire arrows until the timer drops below 1 second.
+6. Switch to the Duplex Terminator and fire arrows at the golem.
+
+- If you follow these steps correctly and have 150 Bonus Attack Speed ​​and sufficient stats, you should be able to achieve kills in under 4 seconds (5 seconds while Derpy?) and a DPS of 7 to 8 million.
+
+# My current status and setup
+- Magical Power: 1,953
+- Power Stone: Fortuitous -> Crit Chance
+- Renowned Reforge, Legion 5, Ferocious Mana 10 on Thermodynamic Armor
+- Fatal Tempo 5 Terminator
+- Duplex 5 Terminator
+- Chimera 5 Ragnarock -> +1,024 Strength (with Hephaestus Remedies Lvl 200 Golden Dragon Pet)
