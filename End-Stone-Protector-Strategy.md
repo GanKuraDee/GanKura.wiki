@@ -36,7 +36,7 @@
 
 If you follow these steps correctly and have 150 Bonus Attack Speed ​​and sufficient stats (especially 500 Ferocity), you should be able to achieve kills in under 4 seconds (5 seconds while Derpy?) and a DPS of 7 to 8 million.
 
-# My current status and setup
+# My current status and setup (balances DPS and Magic Find)
 - Magical Power: 1,953
 - Power Stone: Fortuitous -> Crit Chance
 - Accesory Enrichment: Magic Find
