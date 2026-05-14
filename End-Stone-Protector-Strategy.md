@@ -40,8 +40,8 @@ If you follow these steps correctly and have 150 Bonus Attack Speed ​​and su
 - Magical Power: 1,953
 - Power Stone: Fortuitous -> Crit Chance
 - Thermodynamic Armor (Renowned Reforge, Legion 5, Ferocious Mana 10)
-- Fatal Tempo 5 Terminator (Power 7, Snipe 4, Overload 5, Vicious 5)
-- Duplex 5 Terminator (Power 7, Snipe 4, Overload 5, Vicious 5)
+- Fatal Tempo 5 Terminator (Spiritual Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
+- Duplex 5 Terminator (Spiritual Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
 - Chimera 5 Ragnarock -> +1,024 Strength (with Hephaestus Remedies Lvl 200 Golden Dragon Pet)
 - Fiery 4/4 Hollow Armor
 - Weirder Tuba
