@@ -20,7 +20,7 @@
 
 # Strategy
 0. Prepare Twilight (x4?) and Toxic Arrow Poison (x32?) in your inventory (Make sure to place them so that Twilight is consumed first).
-![alt](url)
+![Twilight & Toxic Arrow Poison](wiki/images/golemimage0_3.png)
 1. While waiting for the Golem to spawn, accumulate 30 Spirit Stacks by defeating mobs such as Zealots while wearing Hollow Armor.
 2. When the message "The ground begins to shake as an End Stone Protector rises from below!" appears in the chat, head to your prefire location and use Hollow Wand to activate Ichor Pool (while holding the Hollow Wand, left-click -> right-click).
 3. Use SOS Flare & Weirder Tuba.
