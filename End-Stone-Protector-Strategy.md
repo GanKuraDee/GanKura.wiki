@@ -9,14 +9,14 @@
 - Tiger or T-Rex Pet -> If your Ferocity does not reach 500
 - 4/4 Hollow Armor (Fiery or above) & Hollow Wand -> +40 Ferocity, 1.2x Damage
 - Ragnarock -> Strength
-- Golden Dragon Pet -> Ragnarock Strength
+- Golden Dragon Pet -> Increases Ragnarock Strength if Chimera is applied
 - Weirder Tuba -> +40 Strength, +10 Crit Damage
 - SOS Flare -> +10 Ferocity, +5 Crit Damage
 - Toxic Arrow Poison (<=32 per Golem?) -> 10% additional Damage & Kills Golem faster
 - Twilight Arrow Poison (<=4 per Golem?) -> 1.1x Damage for 20s
 - Zombie Brain Mixin -> +10 Ferocity
 - Implosion Belt -> Increases explosion damage by 25%
-- Manticore Claw -> +4 Ferocity
+- Manticore Claw -> +4 Ferocity, and copies your active pet's stats 10%
 
 # Strategy
 0. Prepare Twilight (x4?) and Toxic Arrow Poison (x32?) in your inventory (Make sure to place them so that Twilight is consumed first).
@@ -31,37 +31,31 @@
 
 3. Use SOS Flare & Weirder Tuba.
 4. Use Ragnarock when the timer drops below 9 seconds.
-5. After casting Ragnarock, switch to the Fatal Tempo Terminator and prefire arrows until the timer drops below 1 second.
-6. Switch to the Duplex Terminator and fire arrows at the golem.
+5. After casting Ragnarock, switch to the Fatal Tempo Terminator and prefire arrows until the timer drops below 4.5 second, then switch to the Duplex Terminator.
+6. Fire arrows at the golem with Duplex Terminator.
 
-If you follow these steps correctly and have 150 Bonus Attack Speed ​​and sufficient stats (especially 500 Ferocity), you should be able to achieve kills in under 4 seconds (5 seconds while Derpy?) and a DPS of 7 to 8 million.
+If you follow these steps correctly and have 150 Bonus Attack Speed ​​and sufficient stats (especially 500 Ferocity), you should be able to achieve kills in under 4 seconds and a DPS of 7 to 8 million.
 
-# My current status and setup (balances DPS and Magic Find)
-- Magical Power: 1,953
-- Power Stone: Fortuitous -> Crit Chance
-- Accesory Enrichment: Magic Find
+# My current status and setup (balanced DPS and Magic Find)
+- Magical Power: 2,126
+- Power Stone: Warrior
+- Accessory Enrichment: Magic Find
 #### For DPS:
-- Thermodynamic Armor (Renowned Reforge, Legion 5, Ferocious Mana 10)
-- Fatal Tempo 5 Terminator (Spiritual Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
-- Duplex 5 Terminator (Spiritual Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
-- Chimera 5 Ragnarock -> +1,024 Strength (with Hephaestus Remedies Lvl 200 Golden Dragon Pet)
-- Fiery 4/4 Hollow Armor
-- Weirder Tuba
-- SOS Flare
-- 32x Toxic Arrow Poison per Golem (64x while Derpy)
-- 4x Twilight Arrow Poison per Golem
-- Zombie Brain Mixin
-- Implosion Belt (Menacing Reforge)
-- Manticore Claw (Menacing Reforge)
+- Thermodynamic Armor (Renowned Reforge, Legion 5)
+- Lvl 100 T-Rex Pet (Hephaestus Relic)
+- Fatal Tempo 5 Terminator (Hasty Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
+- Duplex 5 Terminator (Hasty Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
+- Lava Shell Necklace (Waxed Reforge) -> Lifeline (+25% Damage)
+- Dragonfade Cloak (Waxed Reforge)
+- Implosion Belt (Waxed Reforge)
+- Manticore Claw (Waxed Reforge)
 
 #### For Magic Find:
-- 4/4 Sorrow Armor (Clover Helmet + 3/4 Sorrow Armor are just better)
-- Rift Necklace (Menacing Reforge)
-- David Cloak (Menacing Reforge)
-- Hephaestus Relic Lvl 200 Golden Dragon Pet
-- Chimera 5 Daedalus Blade (Divine Gift 3) -> Ragnarock can be used as an alternative
-
-Also you can check my latest video: https://www.youtube.com/watch?v=x5Fejr3-XBk
+- 4/4 Sorrow Armor (Renowned Reforge, Legion 5)
+- Rift Necklace (+8 MF)
+- David Cloak (+2 MF)
+- Lvl 200 Golden Dragon Pet (Hephaestus Relic)
+- Chimera 5 Ragnarock (Divine Gift 3)
 
 # Appendix
 - My pb:
