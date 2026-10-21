@@ -12,8 +12,8 @@
 - Golden Dragon Pet -> Increases Ragnarock Strength if Chimera is applied
 - Weirder Tuba -> +40 Strength, +10 Crit Damage
 - SOS Flare -> +10 Ferocity, +5 Crit Damage
-- Toxic Arrow Poison (<=32 per Golem?) -> Deals 10% additional Damage & Kills Golem faster
-- Twilight Arrow Poison (<=4 per Golem?) -> Deals 1.1x Damage for 20s
+- Toxic Arrow Poison -> Deals 10% additional Damage & Kills Golem faster
+- Twilight Arrow Poison -> Deals 1.1x Damage for 20s
 - Zombie Brain Mixin -> +10 Ferocity
 - Implosion Belt -> Increases explosion damage by 25%
 - Manticore Claw -> +4 Ferocity, copies 10% of your active pet's Combat stats
