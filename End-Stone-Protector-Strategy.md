@@ -45,7 +45,7 @@ If you follow these steps correctly and have 150 Bonus Attack Speed ​​and su
 - Lvl 100 T-Rex Pet (Hephaestus Relic)
 - Fatal Tempo 5 Terminator (Hasty Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
 - Duplex 5 Terminator (Hasty Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
-- Lava Shell Necklace (Waxed Reforge) -> Lifeline (+25% Damage)
+- Lava Shell Necklace (Waxed Reforge) -> for Lifeline (+25% Damage)
 - Dragonfade Cloak (Waxed Reforge)
 - Implosion Belt (Waxed Reforge)
 - Manticore Claw (Waxed Reforge)
