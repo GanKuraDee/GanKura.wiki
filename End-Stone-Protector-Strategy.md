@@ -19,7 +19,7 @@
 - Manticore Claw -> +4 Ferocity, copies 10% of your active pet's Combat stats
 
 # Strategy
-0. Prepare Twilight (x4?) and Toxic Arrow Poison (x32?) in your inventory (Make sure to place them so that Twilight is consumed first).
+0. Prepare Twilight and Toxic Arrow Poison in your inventory (Make sure to place them so that Twilight is consumed first).
 <img width="521" height="293" alt="golemimage0_3" src="https://github.com/user-attachments/assets/044db9f7-2f5e-43de-80c9-22bd8ce4e10c" />
 
 1. While waiting for the Golem to spawn, accumulate 30 Spirit Stacks by defeating mobs such as Zealots while wearing Hollow Armor.
