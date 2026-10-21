@@ -1,3 +1,5 @@
+# Updated v2 ‐ 10‐22‐2026
+
 # Setup
 ### Requirement:
 - 4/4 Thermodynamic Armor -> +50 Bonus Attack Speed Cap
