@@ -38,7 +38,7 @@ If you follow these steps correctly and have 150 Bonus Attack Speed ​​and su
 
 # My current status and setup (balanced DPS and Magic Find)
 - Magical Power: 2,126
-- Power Stone: Warrior
+- Power Stone: Warrior (Tuning: +225 Crit Damage)
 - Accessory Enrichment: Magic Find
 #### For DPS:
 - Thermodynamic Armor (Renowned Reforge, Legion 5)
