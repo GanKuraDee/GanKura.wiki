@@ -1,4 +1,4 @@
-# 10/22/2026 - Updated v2
+10/22/2026 - Updated v2
 
 # Setup
 ### Requirement:
