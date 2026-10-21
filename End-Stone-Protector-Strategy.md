@@ -1,22 +1,22 @@
 # Setup
 ### Requirement:
-- 4/4 Thermodynamic Armor -> +50 Bonus Attack Speed Cap
-- Fatal Tempo Terminator -> Ferocity
+- 4/4 Thermodynamic Armor -> Adds +50 Bonus Attack Speed Cap
+- Fatal Tempo Terminator -> Increases Ferocity
 - Explosive Arrows
 
 ### Optional:
-- Duplex Terminator -> +1 Arrow for Damage
+- Duplex Terminator -> Adds +1 Arrow
 - Tiger or T-Rex Pet -> If your Ferocity does not reach 500
-- 4/4 Hollow Armor (Fiery or above) & Hollow Wand -> +40 Ferocity, 1.2x Damage
-- Ragnarock -> Strength
+- 4/4 Hollow Armor (Fiery or above) & Hollow Wand -> Increases +40 Ferocity, deals 1.2x Damage
+- Ragnarock -> Increases Strength
 - Golden Dragon Pet -> Increases Ragnarock Strength if Chimera is applied
-- Weirder Tuba -> +40 Strength, +10 Crit Damage
-- SOS Flare -> +10 Ferocity, +5 Crit Damage
-- Toxic Arrow Poison (<=32 per Golem?) -> 10% additional Damage & Kills Golem faster
-- Twilight Arrow Poison (<=4 per Golem?) -> 1.1x Damage for 20s
-- Zombie Brain Mixin -> +10 Ferocity
+- Weirder Tuba -> Increases +40 Strength, +10 Crit Damage
+- SOS Flare -> Increases +10 Ferocity, +5 Crit Damage
+- Toxic Arrow Poison (<=32 per Golem?) -> Deals 10% additional Damage & Kills Golem faster
+- Twilight Arrow Poison (<=4 per Golem?) -> Deals 1.1x Damage for 20s
+- Zombie Brain Mixin -> Increases +10 Ferocity
 - Implosion Belt -> Increases explosion damage by 25%
-- Manticore Claw -> +4 Ferocity, and copies your active pet's stats 10%
+- Manticore Claw -> Increases +4 Ferocity, copies 10% of your active pet's Combat stats
 
 # Strategy
 0. Prepare Twilight (x4?) and Toxic Arrow Poison (x32?) in your inventory (Make sure to place them so that Twilight is consumed first).
