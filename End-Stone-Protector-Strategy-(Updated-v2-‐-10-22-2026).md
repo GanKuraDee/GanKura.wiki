@@ -31,7 +31,7 @@
 
 3. Use SOS Flare & Weirder Tuba.
 4. Use Ragnarock when the timer drops below 9 seconds.
-5. After casting Ragnarock, switch to the Fatal Tempo Terminator and prefire arrows until the timer drops below 4 second (depends on your ft tier), then switch to the Duplex Terminator.
+5. After casting Ragnarock, switch to the Fatal Tempo Terminator and prefire arrows until the timer drops below 4 second (depends on your FT tier), then switch to the Duplex Terminator.
 6. Fire arrows at the golem with Duplex Terminator.
 
 If you follow these steps correctly and have 150 Bonus Attack Speed ​​and sufficient stats (especially 500 Ferocity), you should be able to achieve kills in under 4 seconds and a DPS of 7 to 8 million.
