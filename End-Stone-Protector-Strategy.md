@@ -9,7 +9,7 @@
 - Tiger or T-Rex Pet -> If your Ferocity does not reach 500
 - 4/4 Hollow Armor (Fiery or above) & Hollow Wand -> +40 Ferocity, 1.2x Damage
 - Ragnarock -> Increases Strength
-- Golden Dragon Pet -> Increases Ragnarock Strength if Chimera is applied
+- Golden Dragon Pet -> Increases Ragnarock Cast Strength if Chimera is applied
 - Weirder Tuba -> +40 Strength, +10 Crit Damage
 - SOS Flare -> +10 Ferocity, +5 Crit Damage
 - Toxic Arrow Poison -> Deals 10% additional Damage & Kills Golem faster
