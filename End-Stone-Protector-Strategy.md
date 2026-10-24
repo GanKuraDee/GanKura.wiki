@@ -37,28 +37,7 @@
 5. After casting Ragnarock, switch to the Fatal Tempo Terminator and prefire arrows until the timer drops below 4 second (depends on your FT tier), then switch to the Duplex Terminator.
 6. Fire arrows at the golem with Duplex Terminator.
 
-If you follow these steps correctly and have 150 Bonus Attack Speed ​​and sufficient stats (especially 500 Ferocity), you should be able to achieve kills in under 4 seconds and a DPS of 7 to 8 million.
-
-# My current status and setup (balanced DPS and Magic Find)
-- Magical Power: 2,126
-- Power Stone: Warrior (Tuning: +225 Crit Damage)
-- Accessory Enrichment: Magic Find
-#### For DPS:
-- Thermodynamic Armor (Renowned Reforge, Legion 5)
-- Lvl 100 T-Rex Pet (Hephaestus Relic)
-- Fatal Tempo 5 Terminator (Hasty Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
-- Duplex 5 Terminator (Hasty Reforge, Power 7, Snipe 4, Overload 5, Vicious 5)
-- Lava Shell Necklace (Waxed Reforge) -> for Lifeline (+25% Damage)
-- Dragonfade Cloak (Waxed Reforge)
-- Implosion Belt (Waxed Reforge)
-- Manticore Claw (Waxed Reforge)
-
-#### For Magic Find:
-- 4/4 Sorrow Armor (Renowned Reforge, Legion 5)
-- Rift Necklace (+8 MF)
-- David Cloak (+2 MF)
-- Lvl 200 Golden Dragon Pet (Hephaestus Relic)
-- Chimera 5 Ragnarock (Divine Gift 3)
+If you follow these steps correctly and have 150 Bonus Attack Speed ​​and sufficient stats (especially 500 Ferocity, 100 Crit Chance), you should be able to achieve kills in under 4 seconds and a DPS of 7 to 8 million.
 
 # Appendix
 - My pb:
