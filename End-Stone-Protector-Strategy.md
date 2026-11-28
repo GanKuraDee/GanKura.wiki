@@ -10,17 +10,18 @@
 
 ### Optional:
 - Duplex Terminator -> +1 Arrow for Damage
-- Tiger or T-Rex Pet -> If your Ferocity does not reach 500
-- 4/4 Hollow Armor (Fiery or above) & Hollow Wand -> +40 Ferocity, 1.2x Damage
 - Ragnarock -> Increases Strength
 - Golden Dragon Pet -> Increases Ragnarock Cast Strength if Chimera is applied
 - Weirder Tuba -> +40 Strength, +10 Crit Damage
+- Implosion Belt -> Increases explosion damage by 25%
+- Tiger or T-Rex Pet -> If your Ferocity does not reach 500
+- 4/4 Hollow Armor (Fiery or above) & Hollow Wand -> +40 Ferocity, 1.2x Damage
 - SOS Flare -> +10 Ferocity, +5 Crit Damage
+- Zombie Brain Mixin -> +10 Ferocity
+- Handy Blood Chalice -. +20 Ferocity
+- Manticore Claw -> +4 Ferocity, copies 10% of your active pet's Combat stats
 - Toxic Arrow Poison -> Deals 10% additional Damage & Kills Golem faster
 - Twilight Arrow Poison -> Deals 1.1x Damage for 20s
-- Zombie Brain Mixin -> +10 Ferocity
-- Implosion Belt -> Increases explosion damage by 25%
-- Manticore Claw -> +4 Ferocity, copies 10% of your active pet's Combat stats
 
 # Strategy
 0. Prepare Twilight and Toxic Arrow Poison in your inventory (Make sure to place them so that Twilight is consumed first).
